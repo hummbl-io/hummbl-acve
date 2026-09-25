@@ -33,7 +33,9 @@ Two divergent ACVE implementations were verified on 2026-09-25:
 
 1. **Schema name drift** — upstream uses `schemas/agent-vulnerability.schema.json`;
    the `.agents` copy uses `acve-record.schema.json`. Record portability between
-   the two is **unverified**.
+   the two is **verified as NOT portable** - all 13 records fail the upstream schema
+   identically, and the conflict is a data model, not a format. See
+   `docs/ACVE-CONSOLIDATION.md`.
 2. **Record drift** — upstream carries 1 record; `.agents` carries 13+, and those
    records name live fleet agents (`devin`, `grok-build`, `opencode`, `pi`).
    The registry with the real content is the one with the weaker engineering.
