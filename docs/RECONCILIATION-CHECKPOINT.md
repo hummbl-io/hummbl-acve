@@ -5,6 +5,11 @@ Scope: the first checkpoint of a cross-repository safety-standards program.
 No source records, source schemas, operational sweeps, or schedulers were changed.
 No public release, canonical namespace assignment, or repository migration occurred.
 
+Follow-up: after operator `continue`, the
+[composition import draft](COMPOSITION-PROFILE-0.1.0-DRAFT.md) implements the next
+checkpoint. The "Result and evidence" table remains the original 30-test snapshot;
+the "Draft composition stage" section reports the subsequent 61-test suite.
+
 ## Result and evidence
 
 The review tool preserves source-qualified identities and original record bytes,
@@ -28,8 +33,8 @@ review artifact, not an approved public vulnerability feed.
 
 ## Draft composition stage (2026-10-07)
 
-The isolated candidate now includes the review-only
-`acve-composition/0.1.0-draft` profile. It makes the Boolean structure
+The candidate now includes the review-only
+[composition import profile 0.1.0 draft](COMPOSITION-PROFILE-0.1.0-DRAFT.md). It makes the Boolean structure
 explicit (`all`/`any`), qualifies identity by source namespace, maps lifecycle
 without inventing missing status, and preserves the exact native record bytes
 inside a checksum-bound base64 envelope. Import and restore are deterministic
@@ -62,7 +67,8 @@ the GitHub Git Trees API for `agents/main` commit
 `3a6c74e617ee8ac858b4c3679fb1f4b90efd7596`. This is a content comparison at
 those revisions, not an assertion that future `main` is unchanged.
 
-Reproduce locally in PowerShell with existing source clones:
+Reproduce both reconciliation and composition-import checks locally in PowerShell
+from this repository root, with the existing source clones:
 
 ```powershell
 python -B -m unittest discover -s tests -v
@@ -70,8 +76,13 @@ python -B tools/reconcile_acve.py `
   --upstream-root C:/Users/Owner/PROJECTS/acve `
   --upstream-ref 45885efb52c4e14961e265f757c70013c2eaf38d `
   --fleet-root C:/Users/Owner/.agents `
-  --fleet-ref 9678f09a18020aed16ef47009b141a97b98445e4
+  --fleet-ref 9678f09a18020aed16ef47009b141a97b98445e4 `
+  --check-composition
 ```
+
+Expect exit 1 for the known cross-source ID review hold, with all 14 import
+round-trips passing. Omit `--check-composition` to reproduce the original
+`reconciliation-evidence.json` report without the additional import results.
 
 The CLI reads immutable Git objects, not dirty working-tree files. It does not
 fetch, execute source modules, write source files, run probes, or change tasks.
@@ -103,11 +114,13 @@ not cryptographically authenticated repository origins.
    native fields in their original records. A source byte hash here is not a
    canonical deployment hash, a signature, or proof of runtime identity.
 
-The proposed next step is a new versioned schema with explicit conjunction and
-disjunction, typed source provenance, lifecycle mapping, and deterministic
-imports that preserve an immutable source envelope. Neither legacy schema
-should be relabeled or changed in place. The registry namespace and canonical
-repository remain operator decisions; this packet does not decide them.
+The proposed schema/import step is now implemented as the draft composition
+profile, with explicit conjunction and disjunction, declared source provenance,
+lifecycle mapping, and deterministic imports that preserve the original bytes.
+The envelope is mutable JSON whose consistency must be rechecked, not an
+immutable or authenticated object. Neither legacy schema has been relabeled or
+changed in place. The registry namespace and canonical repository remain
+operator decisions; this packet does not decide them.
 
 ## What the checks do not establish
 
@@ -175,6 +188,7 @@ and synthetic local tests instead. No service, agent, or paid evaluation was
 launched. Independent non-author review remains pending; Reuben can review and
 make the binding decision without another human or account approving it.
 
-Pause here for operator review of the collision policy, conjunction-preserving
-mapping, and proposed responsibilities. Nothing in the test results authorizes
-cutover. Continuing to a new schema or runtime adapters is a distinct next stage.
+The schema/import draft is ready for independent review of the collision policy,
+conjunction-preserving mapping, and proposed responsibilities. An independently
+implemented consumer and runtime adapters remain separate next stages. Nothing
+in these test results authorizes cutover.

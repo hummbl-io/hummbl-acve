@@ -42,7 +42,7 @@ Even exit 0 is **not** migration approval or evidence that a deployment is safe.
 
 ### Draft composition profile
 
-The review-only `acve-composition/0.1.0-draft` profile provides a typed
+The review-only [composition import profile 0.1.0 draft](docs/COMPOSITION-PROFILE-0.1.0-DRAFT.md) provides a typed
 AND/OR expression, source-qualified identity, lifecycle mapping, and a
 lossless base64 envelope for each native record. `composition.py` validates the
 envelope against the local schema and then rechecks the native schema, source
@@ -50,11 +50,13 @@ bytes, identity, lifecycle, and normalized expression before restoring a
 record. It never opens the declared source path or evaluates live deployment
 state.
 
-Run the contract suite with `python -B -m unittest discover -s tests -v` and
-exercise the pinned sources with `tools/reconcile_acve.py --check-composition`.
-The latter returns exit 1 while the known cross-source ID collision remains a
-review hold; it emits only identities and round-trip results, never native
-record payloads. This draft is not a migration or canonical namespace decision.
+Run the contract suite with `python -B -m unittest discover -s tests -v`.
+For native-record import checks, use the [complete pinned-source command](docs/RECONCILIATION-CHECKPOINT.md#pinned-sources),
+which supplies both repository roots, both commit references, and
+`--check-composition`. It returns exit 1 while the known cross-source ID
+collision remains a review hold. Its summary includes source metadata and check
+results, never native record payloads. This draft is not a migration, live
+affectedness matcher, or canonical namespace decision.
 
 ## Why this repo exists
 
