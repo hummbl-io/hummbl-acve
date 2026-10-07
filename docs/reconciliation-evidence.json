@@ -1,0 +1,278 @@
+{
+  "boolean_assignments_checked": 4520,
+  "deployment_matching_performed": false,
+  "id_collisions": [
+    {
+      "disposition": "preserve-separately; review-required",
+      "id": "ACVE-2026-00001",
+      "members": [
+        "hummbl-dev/acve::ACVE-2026-00001",
+        "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00001"
+      ]
+    }
+  ],
+  "input_schemas": {
+    "fleet": "supported-subset; format-annotation-only",
+    "upstream": "supported-subset; format-annotation-only"
+  },
+  "issues": [],
+  "leaf_semantics_verified": false,
+  "profile": "acve-reconciliation/0.1.0-draft",
+  "purpose": "review-only",
+  "ready_for_cutover": false,
+  "record_count": 14,
+  "records": [
+    {
+      "boolean_structure": {
+        "assignments": 8,
+        "atoms": 3,
+        "status": "pass"
+      },
+      "dialect": "upstream",
+      "id": "ACVE-2026-00001",
+      "identity": "hummbl-dev/acve::ACVE-2026-00001",
+      "lifecycle": "published",
+      "native_schema": "pass",
+      "path": "records/ACVE-2026-00001.json",
+      "revision": "45885efb52c4e14961e265f757c70013c2eaf38d",
+      "source": "hummbl-dev/acve",
+      "source_bytes_sha256": "e36bcd3c70b09fd0a6bdc69c13a9c142322f7af58201c5aa8fda3d1dde081f46",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 32,
+        "atoms": 5,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00001",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00001",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00001.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "2d271b52397da6a20583774322f9ad44b49125261c65ae0c9474f505d00f2c6b",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 4096,
+        "atoms": 12,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00002",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00002",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00002.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "3c18e9bc355f5b418bf993c5f28ff1ede013fecba198dce21e2bbcebbe99083b",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 16,
+        "atoms": 4,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00003",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00003",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00003.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "04337157c2e7aaa2a414fc8f7f8a583353332ad9502e8cfbbb5c3ac2ae7ec032",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 32,
+        "atoms": 5,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00004",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00004",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00004.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "ca55d4c51a13b158fbec517c5a799903f73d06842d076e101a951e6477300815",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 32,
+        "atoms": 5,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00005",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00005",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00005.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "7475a4695ec906dea923dab2bf48167838961e6f3a601de4d04dca6fdc7d5281",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 32,
+        "atoms": 5,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00006",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00006",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00006.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "1a489ab3463acb1414713689e35cbae83f117936a82364405c276c75255e4bcb",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 32,
+        "atoms": 5,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00007",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00007",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00007.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "0696139e159e2f7e8058ad8aa11ed4a1a006514690d966535d2afc04f745c342",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 32,
+        "atoms": 5,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00008",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00008",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00008.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "7768e99959ee75f214ac2d11cd26998c3d975151301fea8cf8c2983f181cb729",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 16,
+        "atoms": 4,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00009",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00009",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00009.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "ee134e0fb5630a79e9d4b07012c2b40e69923d26bb9ad446cf59f49c5cc6f91e",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 32,
+        "atoms": 5,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00010",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00010",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00010.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "881e4ce0abcfec846d903ff067b61bc5715a936d601c33d795e57ed34f3ef07b",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 32,
+        "atoms": 5,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00011",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00011",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00011.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "3279f20e11c9fb5437faa2a2bd62158bef6c4a8babc47d840f9dc9719f7714da",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 64,
+        "atoms": 6,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00012",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00012",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00012.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "9b79f4aca152a47762f7462ebdef028d93da4fcfd985058df69f10e07b651b27",
+      "source_preserved": true
+    },
+    {
+      "boolean_structure": {
+        "assignments": 64,
+        "atoms": 6,
+        "status": "pass"
+      },
+      "dialect": "fleet",
+      "id": "ACVE-2026-00013",
+      "identity": "hummbl-io/agents:docs/schemas/acve::ACVE-2026-00013",
+      "lifecycle": "unspecified",
+      "native_schema": "pass",
+      "path": "docs/schemas/acve/records/ACVE-2026-00013.json",
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "source": "hummbl-io/agents:docs/schemas/acve",
+      "source_bytes_sha256": "10a6ad1ef8225665b534a8abde804b36c4de967424ff95d7fbd77bad86912a6a",
+      "source_preserved": true
+    }
+  ],
+  "sources": [
+    {
+      "revision": "45885efb52c4e14961e265f757c70013c2eaf38d",
+      "schema_bytes_sha256": "90a818e6dfbdfc36194b9b5eb35709109ae784f72ce27cc5ac66e9b56b66130e",
+      "schema_path": "schemas/agent-vulnerability.schema.json",
+      "source": "hummbl-dev/acve"
+    },
+    {
+      "revision": "9678f09a18020aed16ef47009b141a97b98445e4",
+      "schema_bytes_sha256": "a7f91fc963c20b0a444f10a3cae4661946f16dd715b0215d301779ab4df7e715",
+      "schema_path": "docs/schemas/acve/acve-record.schema.json",
+      "source": "hummbl-io/agents:docs/schemas/acve"
+    }
+  ]
+}

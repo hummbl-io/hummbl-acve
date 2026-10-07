@@ -27,6 +27,37 @@ pre-existing sources remain authoritative for their own contents:
 
 Do not treat this README as evidence that either source has been migrated.
 
+### Reconciliation candidate — 2026-10-07
+
+An offline, review-only reconciliation tool now checks pinned source records
+without migrating them. See [the checkpoint](docs/RECONCILIATION-CHECKPOINT.md)
+for source revisions, evidence, limitations, and the proposed cross-repository
+responsibilities. The two registries assign `ACVE-2026-00001` to different
+vulnerabilities; they must remain separate pending an explicit namespace decision.
+
+Run the synthetic tests with `python -B -m unittest discover -s tests -v`.
+`tools/reconcile_acve.py --help` describes the read-only source inspection CLI.
+Its exit codes are 0 (review checks passed), 1 (review hold), and 2 (input error).
+Even exit 0 is **not** migration approval or evidence that a deployment is safe.
+
+### Draft composition profile
+
+The review-only [composition import profile 0.1.0 draft](docs/COMPOSITION-PROFILE-0.1.0-DRAFT.md) provides a typed
+AND/OR expression, source-qualified identity, lifecycle mapping, and a
+lossless base64 envelope for each native record. `composition.py` validates the
+envelope against the local schema and then rechecks the native schema, source
+bytes, identity, lifecycle, and normalized expression before restoring a
+record. It never opens the declared source path or evaluates live deployment
+state.
+
+Run the contract suite with `python -B -m unittest discover -s tests -v`.
+For native-record import checks, use the [complete pinned-source command](docs/RECONCILIATION-CHECKPOINT.md#pinned-sources),
+which supplies both repository roots, both commit references, and
+`--check-composition`. It returns exit 1 while the known cross-source ID
+collision remains a review hold. Its summary includes source metadata and check
+results, never native record payloads. This draft is not a migration, live
+affectedness matcher, or canonical namespace decision.
+
 ## Why this repo exists
 
 Two divergent ACVE implementations were verified on 2026-09-25:
@@ -39,12 +70,11 @@ Two divergent ACVE implementations were verified on 2026-09-25:
 2. **Record drift** — upstream carries 1 record; `.agents` carries 13+, and those
    records name live fleet agents (`devin`, `grok-build`, `opencode`, `pi`).
    The registry with the real content is the one with the weaker engineering.
-3. **Operational drift** — the daily `\HUMMBL\ACVE-FleetSweep` scheduled task runs
-   `.agents/docs/schemas/acve/acve_fleet_sweep.py` and has been **failing**
-   (`LastTaskResult=1`, last run 2026-09-25T06:00 local). Reproduced: the script
-   exits 0 when run from `.agents` and exits 1 from any other working directory,
-   and the task definition has an **empty `WorkingDirectory`**. The sweep is a
-   fleet security control that has not produced a result on its schedule.
+3. **Operational claim corrected** — the original assertion that
+   `\HUMMBL\ACVE-FleetSweep` was broken because of an empty working directory
+   was subsequently retracted on the canonical bus. A findings exit code must
+   not be equated with a crash. See the checkpoint's evidence references. This
+   reconciliation does not assess current task health or change the sweep.
 
 ## Visibility decision
 
@@ -61,7 +91,7 @@ decision from publishing the schema.
 
 1. Which schema is canonical, `agent-vulnerability.schema.json` or `acve-record.schema.json`?
 2. Does `hummbl-dev/acve` (personal account) get archived and redirected here, or stay as the public-facing format repo with this repo holding fleet records?
-3. Does the fleet sweep move here and run from this repo, or stay in `.agents` with a fixed `WorkingDirectory`?
+3. Does the fleet sweep eventually move here, or remain in `.agents`? No task repair is implied by this repository decision.
 4. Should the schema be published separately from the records?
 
 ## License

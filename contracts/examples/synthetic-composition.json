@@ -1,0 +1,39 @@
+{
+  "expression": {
+    "any": [
+      {
+        "all": [
+          {
+            "native": {
+              "dialect": "fleet/1.0.0",
+              "pointer": "/affected/0/harness"
+            }
+          },
+          {
+            "native": {
+              "dialect": "fleet/1.0.0",
+              "pointer": "/affected/0/permissions"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "identity": {
+    "id": "ACVE-2099-00001",
+    "namespace": "example.invalid/synthetic"
+  },
+  "lifecycle": {
+    "state": "unspecified"
+  },
+  "purpose": "review-only",
+  "schema_version": "acve-composition/0.1.0-draft",
+  "source": {
+    "bytes_base64": "ewogICJzY2hlbWFfdmVyc2lvbiI6ICIxLjAuMCIsCiAgImlkIjogIkFDVkUtMjA5OS0wMDAwMSIsCiAgInB1Ymxpc2hlZCI6ICIyMDk5LTAxLTAxVDAwOjAwOjAwWiIsCiAgIm1vZGlmaWVkIjogIjIwOTktMDEtMDFUMDA6MDA6MDBaIiwKICAid2l0aGRyYXduIjogbnVsbCwKICAic3VtbWFyeSI6ICJTeW50aGV0aWMgZml4dHVyZSBvbmx5OyBub3QgYSByZWFsIHZ1bG5lcmFiaWxpdHkgYWR2aXNvcnkuIiwKICAiYWZmZWN0ZWQiOiBbCiAgICB7CiAgICAgICJoYXJuZXNzIjogewogICAgICAgICJuYW1lIjogImV4YW1wbGUtaGFybmVzcyIKICAgICAgfSwKICAgICAgInBlcm1pc3Npb25zIjogewogICAgICAgICJyZXF1aXJlc19hbnkiOiBbCiAgICAgICAgICAiZXhlYyIsCiAgICAgICAgICAiZnNfd3JpdGUiCiAgICAgICAgXQogICAgICB9LAogICAgICAibm90ZXMiOiAiQm90aCBmYWNldHMgbXVzdCBob2xkLiBObyBsaXZlIHRhcmdldC4iCiAgICB9CiAgXQp9Cg==",
+    "bytes_sha256": "f41bd7824a592553bbce6fa5c57b2b4df8138e20306d2590154a12896ca597bf",
+    "dialect": "fleet/1.0.0",
+    "encoding": "base64",
+    "path": "records/ACVE-2099-00001.json",
+    "revision": "0000000000000000000000000000000000000000"
+  }
+}
