@@ -126,7 +126,7 @@ def _rows(raw: bytes, pin: dict, expected: dict) -> list[tuple[dict, dict]]:
     result = []
     for number, line in enumerate(lines, 1):
         # A CR immediately before LF is part of the line terminator, not the row.
-        if line.endswith(b"\r"):
+        if line.endswith(b"\r") and (number < len(lines) or raw.endswith(b"\n")):
             line = line[:-1]
         _require(bool(line.strip()), "blank_row")
         result.append((_json(line), {**pin, "locator": f"jsonl:{number}", "row_sha256": _sha(line)}))

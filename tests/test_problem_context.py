@@ -243,6 +243,13 @@ class ProblemContextTests(unittest.TestCase):
             with self.subTest(value=value), self.assertRaises(ContextError):
                 self.build(pin=value)
 
+    def test_bare_final_cr_is_row_whitespace_not_a_crlf_terminator(self):
+        raw = wire(self.rows).rstrip(b"\n") + b"\r"
+        result = adapt_context(raw, pin=pin(raw), expected_pin=pin(raw),
+                               millennium=ref(SOURCED, "M7"), wicked=ref(WICKED, "P14"))
+        self.assertEqual(result["crosswalk_ref"]["row_sha256"],
+                         hashlib.sha256(raw.split(b"\n")[-1]).hexdigest())
+
 
 if __name__ == "__main__":
     unittest.main()

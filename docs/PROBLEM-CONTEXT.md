@@ -140,7 +140,7 @@ Full regression: `python -m unittest discover -s tests -v`.
 Coverage: `python -m pytest tests/test_problem_context.py tests/test_problem_context_cli.py --cov=problem_context --cov=tools.problem_context --cov-report=term-missing`.
 Type check: `python -m mypy --explicit-package-bases --follow-imports=skip problem_context.py tools/problem_context.py`.
 
-Local validation on Windows/Python 3.14.6: 30 new tests; full suite 165 passed
+Local validation on Windows/Python 3.14.6: 31 new tests; full suite 166 passed
 (plus 177 pytest subtests). Coverage: adapter 100%, CLI 95%, combined 99%; the
 two uncovered CLI lines are script-entry guards exercised separately by an
 isolated subprocess test. Mypy passed for both new source files with imported
