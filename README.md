@@ -60,6 +60,25 @@ affectedness matcher, or canonical namespace decision.
 
 ## Why this repo exists
 
+### Aligned execution evidence candidate — 2026-10-12
+
+The operator's direction is to **retain both repositories and keep them aligned**.
+This candidate adds an independent enterprise observation evaluator, shared
+schema/conformance fixtures, a cross-repository checker, and an offline synthetic
+capability replay. See [the observation profile](docs/OBSERVATION.md) and
+[implementation scope](docs/EXECUTION-EVIDENCE-BUILD.md). Native advisory formats
+and source-qualified record identities remain unchanged. No production lifecycle
+or personal check-in is executed by the replay.
+
+```sh
+python -B tools/check_alignment.py --personal-root ../acve --summary
+python -B tools/replay_capability_demo.py --personal-root ../acve --fleet-root ../agents
+```
+
+Supply trusted local checkouts: these tools execute their local Python source.
+An aligned test result is not authorization, an independent review, or a safety
+verdict. This implementation does not choose a canonical advisory dialect.
+
 Two divergent ACVE implementations were verified on 2026-09-25:
 
 1. **Schema name drift** — upstream uses `schemas/agent-vulnerability.schema.json`;
@@ -90,7 +109,7 @@ decision from publishing the schema.
 ## Open questions (routed for fleet consensus)
 
 1. Which schema is canonical, `agent-vulnerability.schema.json` or `acve-record.schema.json`?
-2. Does `hummbl-dev/acve` (personal account) get archived and redirected here, or stay as the public-facing format repo with this repo holding fleet records?
+2. Both `hummbl-dev/acve` and `hummbl-io/hummbl-acve` remain active per operator direction. Which publication and release responsibilities should each own? This candidate does not decide visibility or archival.
 3. Does the fleet sweep eventually move here, or remain in `.agents`? No task repair is implied by this repository decision.
 4. Should the schema be published separately from the records?
 
