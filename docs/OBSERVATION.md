@@ -114,9 +114,13 @@ explicit expected outcomes and independent consumer agreement. The second uses
 synthetic lifecycle reports only; it does not invoke lifecycle skills or read
 personal check-ins. Its context links demonstrate interoperability, not RSI.
 
-## Packaging
+## Personal toolkit packaging
 
-`schemas/` remains the canonical authoring location. The build copies those
+In `hummbl-dev/acve`, `schemas/` remains the canonical authoring location. Its build copies those
 unchanged bytes into wheel resources. Source checkouts, installed packages and
 zip-imported wheels can load schemas; no duplicate source schema is maintained.
 The runtime remains Python 3.11+ standard library only.
+
+This enterprise checkout instead keeps its observation schema under
+`contracts/` and runs the local `observation.py` implementation. It does not
+currently publish the personal toolkit's wheel or inherit its packaging layout.
