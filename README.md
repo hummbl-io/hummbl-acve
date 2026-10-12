@@ -13,6 +13,10 @@ agent contract (package.json) -> agent-lock (package-lock.json) -> ACVE record (
 
 Zero dependencies. Python 3.11+ stdlib only. Everything here runs offline.
 
+The candidate [problem-context adapter](docs/PROBLEM-CONTEXT.md) connects pinned
+Millennium/wicked crosswalk rows to reference-only ACVE context. It distinguishes
+sourced grades from model agreement and never promotes either into proof.
+
 ## Status
 
 **Scaffold — not yet the canonical source of truth.** This repo was created
