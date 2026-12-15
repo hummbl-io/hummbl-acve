@@ -115,4 +115,4 @@ decision from publishing the schema.
 
 ## License
 
-Apache-2.0, inherited from `hummbl-dev/acve`. To be added with the code migration.
+Apache License 2.0 — see [LICENSE](LICENSE).
