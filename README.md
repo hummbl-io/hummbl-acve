@@ -23,7 +23,7 @@ pre-existing sources remain authoritative for their own contents:
 | Source | Holds | Missing |
 |---|---|---|
 | `hummbl-dev/acve` (private, Apache-2.0, pushed 2026-09-22) | `acve/` package (cli, feed, lockhash, match, validator), `tests/`, `pyproject.toml`, CI `validate.yml`, `SPEC.md` | all records after `ACVE-2026-00001` |
-| `.agents/docs/schemas/acve/` (tracked in hummbl-io/agents) | records `ACVE-2026-00001`..`00013`+, `feed.jsonl`, `acve_lockgen.py`, `acve_fleet_sweep.py` | package structure, tests, CI, pyproject |
+| `.agents/docs/schemas/acve/` (tracked in hummbl-io/agents) (internal repo — fleet members only) | records `ACVE-2026-00001`..`00013`+, `feed.jsonl`, `acve_lockgen.py`, `acve_fleet_sweep.py` | package structure, tests, CI, pyproject |
 
 Do not treat this README as evidence that either source has been migrated.
 

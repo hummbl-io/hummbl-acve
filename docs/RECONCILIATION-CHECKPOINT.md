@@ -53,7 +53,7 @@ and an explicit namespace decision remain pending.
 | Source | Commit | Dialect |
 |---|---|---|
 | `hummbl-dev/acve` | `45885efb52c4e14961e265f757c70013c2eaf38d` | `avr/1.0.0` |
-| `hummbl-io/agents`, `docs/schemas/acve` | `9678f09a18020aed16ef47009b141a97b98445e4` | `1.0.0` |
+| `hummbl-io/agents` (internal repo — fleet members only), `docs/schemas/acve` | `9678f09a18020aed16ef47009b141a97b98445e4` | `1.0.0` |
 
 The candidate checkout starts at `hummbl-io/hummbl-acve` commit
 `c37d148c18ceaf746692992ab75d2d44bbaf9350`, on branch
@@ -98,7 +98,7 @@ not cryptographically authenticated repository origins.
    concerns automatic local tool loading from an untrusted working directory.
    These are not aliases of one vulnerability. Preserve
    `hummbl-dev/acve::ACVE-2026-00001` and
-   `hummbl-io/agents:docs/schemas/acve::ACVE-2026-00001` until an explicit
+   `hummbl-io/agents (internal repo — fleet members only):docs/schemas/acve::ACVE-2026-00001` until an explicit
    registry/namespace policy assigns any future identifiers. Never overwrite
    either entry or infer equivalence from the shared number.
 2. **Preserve composition before choosing a unified grammar.** Fleet clauses
