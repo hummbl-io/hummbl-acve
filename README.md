@@ -65,9 +65,11 @@ affectedness matcher, or canonical namespace decision.
 
 ## Why this repo exists
 
-### Aligned execution evidence candidate — 2026-10-12
+### Aligned execution evidence candidate — 2026-10-12 (historical)
 
-The operator's direction is to **retain both repositories and keep them aligned**.
+At the time of this 2026-10-12 milestone (prior to consolidation in
+`hummbl-io/chitin` (internal repo — fleet members only)), the working direction
+was to retain both standalone repositories and keep them aligned.
 This candidate adds an independent enterprise observation evaluator, shared
 schema/conformance fixtures, a cross-repository checker, and an offline synthetic
 capability replay. See [the observation profile](docs/OBSERVATION.md) and
@@ -111,10 +113,14 @@ A public ACVE registry is a reasonable long-term goal — the format is more use
 the more people use it — but publishing our own affected configs is a separate
 decision from publishing the schema.
 
-## Open questions (routed for fleet consensus)
+## Open questions (historical — pre-consolidation)
+
+> **Historical note:** The questions below reflect the 2026-10-12
+> pre-consolidation state before active ACVE development moved to
+> `hummbl-io/chitin` (internal repo — fleet members only).
 
 1. Which schema is canonical, `agent-vulnerability.schema.json` or `acve-record.schema.json`?
-2. Both `hummbl-dev/acve` and `hummbl-io/hummbl-acve` remain active per operator direction. Which publication and release responsibilities should each own? This candidate does not decide visibility or archival.
+2. Prior to consolidation in `hummbl-io/chitin` (internal repo — fleet members only), both `hummbl-dev/acve` and `hummbl-io/hummbl-acve` were kept aligned. Publication and archival disposition are now tracked separately while open issues are triaged.
 3. Does the fleet sweep eventually move here, or remain in `.agents`? No task repair is implied by this repository decision.
 4. Should the schema be published separately from the records?
 
