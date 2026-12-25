@@ -1,5 +1,9 @@
 # hummbl-acve
 
+> [!IMPORTANT]
+> **Superseded by `hummbl-io/chitin` (internal repo — fleet members only).**
+> Consolidated ACVE development, schemas, tools, and fleet vulnerability records have moved to `hummbl-io/chitin` (internal repo — fleet members only) under the `chitin` package namespace. This public repository is retained as a historical reference snapshot while open issues are triaged.
+
 **ACVE — Agentic Configuration Vulnerability Enumeration.**
 
 A CVE-style registry for **resolved AI agent configurations** — not components,
@@ -15,10 +19,11 @@ Zero dependencies. Python 3.11+ stdlib only. Everything here runs offline.
 
 ## Status
 
-**Scaffold — not yet the canonical source of truth.** This repo was created
-2026-09-25 as the org home for ACVE. The consolidation described in
-`docs/ACVE-CONSOLIDATION.md` has **not** been executed. Until it is, the two
-pre-existing sources remain authoritative for their own contents:
+**Superseded historical scaffold — not the canonical source of truth.** This
+repo was created 2026-09-25 as the staging home for ACVE consolidation. Active
+consolidated development now lives in `hummbl-io/chitin` (internal repo — fleet
+members only). The table below documents the pre-consolidation snapshot preserved
+here for historical reference:
 
 | Source | Holds | Missing |
 |---|---|---|
